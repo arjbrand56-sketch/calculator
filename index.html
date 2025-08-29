@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        /* .main{
+            background-color: wheat;
+            width: 100%;
+            height: 60%;
+        }
+        .tr1 , .tr2 , .tr3 , .tr4 , .tr5 , .tr6{
+            width: 36%;
+            text-align: center;
+            height: 20px;
+            background-color: aqua;
+        } */
+         .tr2 , .tr3 , .tr4 , .tr5 , .tr6{
+            display: flex;
+         }
+         input[type="button"]{
+            width: 42.8px;
+         }
+    </style>
+</head>
+<body>
+    <div class="main">
+        <div class="tr1">
+            <div class="div1"><input type="text" name="" id="a"></div>
+        </div>
+        <div class="tr2">
+            <div class="div2"><input type="button" value="(" onclick="pick(`)(`)" ></div>
+            <div class="div3"><input type="button" value=")" onclick="pick(`)(`)" ></div>
+            <div class="div4"><input type="button" value="%" onclick="pick(`%`)" ></div>
+            <div class="div5"><input type="button" value="C" onclick="clr()" ></div>
+        </div>
+        <div class="tr3">
+            <div class="div6"><input type="button" value="1" onclick="pick(`1`)" ></div>
+            <div class="div7"><input type="button" value="2" onclick="pick(`2`)" ></div>
+            <div class="div8"><input type="button" value="3" onclick="pick(`3`)" ></div>
+            <div class="div9"><input type="button" value="/" onclick="pick(`/`)" ></div>
+        </div>
+        <div class="tr4">
+            <div class="div10"><input type="button" value="4" onclick="pick(`4`)" ></div>
+            <div class="div11"><input type="button" value="5" onclick="pick(`5`)" ></div>
+            <div class="div12"><input type="button" value="6" onclick="pick(`6`)" ></div>
+            <div class="div13"><input type="button" value="-" onclick="pick(`-`)" ></div>
+        </div>
+        <div class="tr5">
+            <div class="div14"><input type="button" value="7" onclick="pick(`7`)" ></div>
+            <div class="div15"><input type="button" value="8" onclick="pick(`8`)" ></div>
+            <div class="div16"><input type="button" value="9" onclick="pick(`9`)" ></div>
+            <div class="div17"><input type="button" value="+" onclick="pick(`+`)" ></div>
+        </div>
+        <div class="tr6">
+            <div class="div18"><input type="button" value="." onclick="pick(`.`)" ></div>
+            <div class="div19"><input type="button" value="0" onclick="pick(`0`)" ></div>
+            <div class="div20"><input type="button" value="=" onclick="solve(`=`)" ></div>
+            <div class="div21"><input type="button" value="*" onclick="pick(`*`)" ></div>
+        </div>
+    </div>
+
+
+    <script>
+                function pick(val){
+    document.getElementById("a").value +=val;
+}
+
+function clr(){
+    document.getElementById("a").value = "";
+}
+
+function solve(){
+   var x =  document.getElementById("a").value;
+   var y = eval(x);
+   document.getElementById("a").value=y;
+}
+    </script>
+</body>
+</html>
